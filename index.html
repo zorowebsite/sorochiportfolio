@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chukwu Sorochi — UI/UX & Product Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Sorochi<span>.ux</span></a>
+      <nav class="nav-links">
+        <a href="#work">Selected Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="btn-nav">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge">Available for UI/UX & Frontend Roles</div>
+        <h1>Designing intuitive digital experiences that <span>solve real problems.</span></h1>
+        <p>
+          I’m <strong>Chukwu Sorochi</strong>, a UI/UX Designer and Software Engineer crafting clean mobile interfaces, interactive Figma prototypes, and user-centered web products.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn-primary">Explore Figma Projects</a>
+          <a href="https://github.com/zorowebsite" target="_blank" rel="noopener" class="btn-secondary">GitHub Profile</a>
+        </div>
+      </div>
+
+      <!-- Visual Design Spec Card -->
+      <div class="hero-card">
+        <div class="card-top">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="file-name">Design_System_v2.fig</span>
+        </div>
+        <div class="spec-grid">
+          <div class="spec-box">
+            <span class="spec-label">Primary Tool</span>
+            <strong>Figma & Prototyping</strong>
+          </div>
+          <div class="spec-box">
+            <span class="spec-label">Focus</span>
+            <strong>Mobile & Web UI</strong>
+          </div>
+          <div class="spec-box">
+            <span class="spec-label">Handoff</span>
+            <strong>HTML / CSS / JS Ready</strong>
+          </div>
+          <div class="spec-box accent-box">
+            <span class="spec-label">Grid System</span>
+            <strong>8pt Spatial Grid</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="work" class="work-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Featured Figma Projects</h2>
+          <p>Click any project to inspect design details or launch the interactive prototype.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="mobile">Mobile App</button>
+          <button class="filter-btn" data-filter="web">Web UI</button>
+          <button class="filter-btn" data-filter="prototype">Interactive Prototype</button>
+        </div>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card" data-category="mobile prototype">
+          <div class="project-thumb">
+            <!-- REPLACE src WITH YOUR SCREENSHOT PATH (e.g., images/project1.png) -->
+            <img src="fortis.png" alt="fortis.png" />
+            <span class="tag">Mobile App • Prototype</span>
+          </div>
+          <div class="project-body">
+            <h3>FORTIS MOBILE</h3>
+            <p>A visial representation of how the fortis mobile web app should look and behave like.</p>
+            <div class="project-links">
+              <!-- PASTE YOUR FIGMA LINK IN href BELOW -->
+              <a href="https://www.figma.com/design/dRpxa0JblSOY3gvqFl2AIP/Untitled?node-id=3-4&t=yqbqjsKNsEMPZzz6-1" target="_blank" rel="noopener" class="figma-link">
+                Open in Figma ↗
+              </a>
+              <button class="preview-btn"
+                data-title="Project 1 Title"
+                data-role="UI/UX Designer"
+                data-tools="Figma, Auto Layout, Prototyping"
+                data-desc="Detailed overview of your design decisions, user flow, and interactive components for Project 1."
+                data-img="https://placehold.co/900x550/161b26/a78bfa?text=Project+1+Full+Preview"
+                data-figma="https://www.figma.com/design/dRpxa0JblSOY3gvqFl2AIP/Untitled?node-id=3-4&t=yqbqjsKNsEMPZzz6-1">
+                Quick View
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card" data-category="web">
+          <div class="project-thumb">
+            <!-- REPLACE src WITH YOUR SCREENSHOT PATH (e.g., images/project2.png) -->
+            <img src="ezra.png" alt="Project 2 Preview" />
+            <span class="tag">Web UI • Responsive</span>
+          </div>
+          <div class="project-body">
+            <h3>EZRA AI</h3>
+            <p>A simple Ai system and how it should behave and how it should be visually represented.</p>
+            <div class="project-links">
+              <!-- PASTE YOUR FIGMA LINK IN href BELOW -->
+              <a href="https://www.figma.com/design/SeGMr5hLAqdB1gCu2xbnQw/Untitled?node-id=0-1&m=dev&t=Oa4nEwYtf1QN9ZAt-1" target="_blank" rel="noopener" class="figma-link">
+                Open in Figma ↗
+              </a>
+              <button class="preview-btn"
+                data-title="EZRA AI"
+                data-role="UI/UX Designer"
+                data-tools="Figma, Wireframing, Design System"
+                data-desc="Detailed overview of your design decisions, user flow, and responsive layout for Project 2."
+                data-img="https://placehold.co/900x550/161b26/38bdf8?text=P"
+                data-figma="https://www.figma.com/design/SeGMr5hLAqdB1gCu2xbnQw/Untitled?node-id=0-1&m=dev&t=Oa4nEwYtf1QN9ZAt-1">
+                Quick View
+              </button>
+            </div>
+          </div>
+        </article>
+
+        
+
+        
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div>
+        <h2>Have a product idea or role in mind?</h2>
+        <p>Reach out directly or inspect my code repositories.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:chukwusorochi@gmail.com" class="btn-primary">chukwusorochi@gmail.com</a>
+        <a href="https://x.com/zo_r001" target="_blank" rel="noopener" class="btn-secondary">X (Twitter)</a>
+        <a href="https://github.com/zorowebsite" target="_blank" rel="noopener" class="btn-secondary">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-Page Quick View Modal -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+      
+      <div class="modal-details">
+        <h3 id="modalTitle"></h3>
+        <div class="modal-meta">
+          <span id="modalRole"></span>  <span id="modalTools"></span>
+        </div>
+        <p id="modalDesc"></p>
+        <a id="modalFigmaBtn" href="#" target="_blank" rel="noopener" class="btn-primary">
+          Launch Interactive Figma File ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
